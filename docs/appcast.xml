@@ -3,13 +3,12 @@
     <channel>
         <title>Braus</title>
         <item>
-            <title>1.3.0</title>
-            <pubDate>Tue, 22 Dec 2026 15:40:32 +0100</pubDate>
-            <sparkle:criticalUpdate/>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>1.3.0</sparkle:shortVersionString>
+            <title>1.3.1</title>
+            <pubDate>Wed, 23 Dec 2026 10:16:41 +0100</pubDate>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ForteAI-Org/braus-releases/releases/download/v1.3.0/Braus-1.3.0-24.zip" length="272586970" type="application/octet-stream" sparkle:edSignature="8Kd+e3hGIjcrmDTOLUYPbFShRazRDVcx47DHy+wRfJdMyWvivZmQUSZwIZZYww+GM2TnO7bWO8EowqLdo9vBCA=="/>
+            <enclosure url="https://github.com/ForteAI-Org/braus-releases/releases/download/v1.3.1/Braus-1.3.1-25.zip" length="272622781" type="application/octet-stream" sparkle:edSignature="LBK2t1RXXv55zSwN6JxcY+G9LdBjbFQoZsmH6NU0DaBmF4LcPtT2IYXr2YrbevgvU1EuIgPdADVORCDIGF2aDg=="/>
         </item>
     </channel>
 </rss>
